@@ -158,6 +158,9 @@ _ou par courriel à :_
 paul.reuss@orange.fr
 
 
+L'acquisition de ce produit est réservée à une utilisation strictement personnelle. L'acquéreur s'engage à ne pas le diffuser à une tierce personne, en tout ou en partie.
+
+
 
 
 
