@@ -1,6 +1,4 @@
-Welcome to the NAO wiki!
 
- #  Neutronique animée par ordinateur
 
 ![logo](https://github.com/reusspaul/NAO-Essai/blob/master/Logo-NAO.jpg)
 
